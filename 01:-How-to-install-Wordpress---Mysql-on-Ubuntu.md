@@ -1,0 +1,1 @@
+> This is guide was builded on a php 7.4 version. At this version exist fpm as a service to restart any time restart ginny
